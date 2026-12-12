@@ -1,0 +1,7 @@
+{
+  "id_width": 4,
+  "depots": {
+    "NORTH": {"records": 2, "units": 20},
+    "SOUTH": {"records": 2, "units": 12}
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "knolo-tabular-handoff",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "Apache-2.0",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node reproduce.mjs",
+    "rebuild": "node reproduce.mjs --write"
+  },
+  "dependencies": {
+    "@knolo/box": "0.1.2",
+    "@knolo/cli": "6.2.11",
+    "@knolo/core": "6.2.5",
+    "@knolo/mcp": "0.2.4"
+  },
+  "overrides": { "@knolo/core": "6.2.5" }
+}

@@ -1,0 +1,3 @@
+node_modules/
+.knolo-work-*/
+__pycache__/
